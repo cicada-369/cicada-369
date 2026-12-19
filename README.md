@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.jpg" alt="Cicada 369 logo" width="220">
+</p>
+
 # Bo Kaung
 
 I build security tooling for AI agents and the web — static analysis, agent
